@@ -1,0 +1,38 @@
+import 'package:flutter/material.dart';
+import 'package:lottie/lottie.dart';
+import 'package:student/studentdirectoryapp.dart';
+
+class Splash extends StatefulWidget {
+  const Splash({super.key});
+  @override
+  State<Splash> createState() => _SplashState();
+}
+
+
+class _SplashState extends State<Splash> {
+  @override
+  void initState() {
+    super.initState();
+    Future.delayed(Duration(seconds: 2), () {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (context) => Studentdirectoryapp()),
+      );
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.white,
+      body: Center(
+        child: Column(mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Lottie.asset("assets/im.json"),
+          Text("Student Directory",style: TextStyle(fontSize: 30),)
+          ],
+        ),
+      ),
+    );
+  }
+}
