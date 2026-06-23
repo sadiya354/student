@@ -36,10 +36,11 @@ class _StudentdirectoryappState extends State<Studentdirectoryapp> {
             Text("Course"),
             TextField(controller: coursec),
             ElevatedButton(
+             
               onPressed: () {
                 updatestudent(namec.text, regc.text, coursec.text, doc.id);
               },
-              child: Text("Edit student"),
+              child: Text("Edit"),
             ),
           ],
         );
